@@ -484644,8 +484644,8 @@
       "seats" : 
       {
         "capacity" : 80,
-        "remaining" : 32,
-        "taken" : 48
+        "remaining" : 30,
+        "taken" : 50
       },
       "title" : 
       [
@@ -506970,8 +506970,8 @@
       "seats" : 
       {
         "capacity" : 120,
-        "remaining" : 18,
-        "taken" : 102
+        "remaining" : 17,
+        "taken" : 103
       },
       "title" : 
       [
@@ -528303,8 +528303,8 @@
       "seats" : 
       {
         "capacity" : 15,
-        "remaining" : 4,
-        "taken" : 11
+        "remaining" : 3,
+        "taken" : 12
       },
       "title" : 
       [
@@ -601314,8 +601314,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 17,
-        "taken" : 8
+        "remaining" : 16,
+        "taken" : 9
       },
       "title" : 
       [
@@ -758295,8 +758295,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 15,
-        "remaining" : 0,
+        "capacity" : 20,
+        "remaining" : 5,
         "taken" : 15
       },
       "title" : 
@@ -844430,8 +844430,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 8,
-        "taken" : 17
+        "remaining" : 7,
+        "taken" : 18
       },
       "title" : 
       [
@@ -863532,8 +863532,8 @@
       "seats" : 
       {
         "capacity" : 45,
-        "remaining" : 18,
-        "taken" : 27
+        "remaining" : 17,
+        "taken" : 28
       },
       "title" : 
       [
@@ -864526,8 +864526,8 @@
       "seats" : 
       {
         "capacity" : 45,
-        "remaining" : 38,
-        "taken" : 7
+        "remaining" : 37,
+        "taken" : 8
       },
       "title" : 
       [
@@ -945341,8 +945341,8 @@
       "seats" : 
       {
         "capacity" : 150,
-        "remaining" : 75,
-        "taken" : 75
+        "remaining" : 73,
+        "taken" : 77
       },
       "title" : 
       [
@@ -947092,8 +947092,8 @@
       "seats" : 
       {
         "capacity" : 40,
-        "remaining" : 0,
-        "taken" : 40
+        "remaining" : -13,
+        "taken" : 53
       },
       "title" : 
       [
@@ -952039,8 +952039,8 @@
       "seats" : 
       {
         "capacity" : 128,
-        "remaining" : 2,
-        "taken" : 126
+        "remaining" : 0,
+        "taken" : 128
       },
       "title" : 
       [
@@ -967563,8 +967563,8 @@
       "seats" : 
       {
         "capacity" : 115,
-        "remaining" : -1,
-        "taken" : 116
+        "remaining" : -2,
+        "taken" : 117
       },
       "title" : 
       [
@@ -971428,8 +971428,8 @@
       "seats" : 
       {
         "capacity" : 150,
-        "remaining" : 91,
-        "taken" : 59
+        "remaining" : 89,
+        "taken" : 61
       },
       "title" : 
       [
@@ -972549,8 +972549,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 0,
-        "taken" : 60
+        "remaining" : -4,
+        "taken" : 64
       },
       "title" : 
       [
@@ -973336,8 +973336,8 @@
       "seats" : 
       {
         "capacity" : 90,
-        "remaining" : 27,
-        "taken" : 63
+        "remaining" : 25,
+        "taken" : 65
       },
       "title" : 
       [
@@ -976927,8 +976927,8 @@
       "seats" : 
       {
         "capacity" : 20,
-        "remaining" : 9,
-        "taken" : 11
+        "remaining" : 8,
+        "taken" : 12
       },
       "title" : 
       [
@@ -1035583,8 +1035583,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 0,
-        "taken" : 60
+        "remaining" : -1,
+        "taken" : 61
       },
       "title" : 
       [
@@ -1072684,8 +1072684,8 @@
       "seats" : 
       {
         "capacity" : 135,
-        "remaining" : 59,
-        "taken" : 76
+        "remaining" : 58,
+        "taken" : 77
       },
       "title" : 
       [
@@ -1104000,8 +1104000,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : 25,
-        "taken" : 5
+        "remaining" : 23,
+        "taken" : 7
       },
       "title" : 
       [
@@ -1106615,8 +1106615,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 12,
-        "taken" : 48
+        "remaining" : 10,
+        "taken" : 50
       },
       "title" : 
       [
@@ -1173560,8 +1173560,8 @@
       "seats" : 
       {
         "capacity" : 170,
-        "remaining" : 159,
-        "taken" : 11
+        "remaining" : 158,
+        "taken" : 12
       },
       "title" : 
       [
@@ -1301563,30 +1301563,7 @@
         "Category Theory & Cogtn In Ai"
       ]
     },
-    "202701" : 
-    {
-      "attributes" : [],
-      "credits" : 
-      {
-        "max" : 4,
-        "min" : 4
-      },
-      "instructors" : 
-      [
-        "Yingrui Yang"
-      ],
-      "seats" : 
-      {
-        "capacity" : 25,
-        "remaining" : 0,
-        "taken" : 25
-      },
-      "title" : 
-      [
-        "Principles: Integratn Science"
-      ]
-    },
-    "latest_term" : "202701"
+    "latest_term" : "202609"
   },
   "PSYC-4962" : 
   {
