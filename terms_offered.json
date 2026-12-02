@@ -381034,8 +381034,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 100,
-        "remaining" : 39,
+        "capacity" : 70,
+        "remaining" : 9,
         "taken" : 61
       },
       "title" : 
@@ -395249,8 +395249,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : 19,
+        "capacity" : 15,
+        "remaining" : 9,
         "taken" : 6
       },
       "title" : 
@@ -400549,8 +400549,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 15,
-        "remaining" : 12,
+        "capacity" : 10,
+        "remaining" : 7,
         "taken" : 3
       },
       "title" : 
@@ -405647,8 +405647,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 20,
-        "remaining" : 12,
+        "capacity" : 15,
+        "remaining" : 7,
         "taken" : 8
       },
       "title" : 
@@ -768290,8 +768290,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 15,
-        "remaining" : 7,
+        "capacity" : 10,
+        "remaining" : 2,
         "taken" : 8
       },
       "title" : 
@@ -1194892,8 +1194892,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 20,
-        "remaining" : 17,
+        "capacity" : 50,
+        "remaining" : 47,
         "taken" : 3
       },
       "title" : 
