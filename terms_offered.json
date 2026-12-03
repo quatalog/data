@@ -318289,8 +318289,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 24,
-        "remaining" : 22,
+        "capacity" : 12,
+        "remaining" : 10,
         "taken" : 2
       },
       "title" : 
@@ -749286,8 +749286,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 21,
-        "taken" : 4
+        "remaining" : 18,
+        "taken" : 7
       },
       "title" : 
       [
@@ -799814,8 +799814,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 24,
-        "remaining" : 24,
+        "capacity" : 12,
+        "remaining" : 12,
         "taken" : 0
       },
       "title" : 
@@ -845327,7 +845327,34 @@
         "It And Society"
       ]
     },
-    "latest_term" : "202601"
+    "202701" : 
+    {
+      "attributes" : 
+      [
+        "[CI]",
+        "[HInq]"
+      ],
+      "credits" : 
+      {
+        "max" : 4,
+        "min" : 4
+      },
+      "instructors" : 
+      [
+        "Katherine Anne Tyrol"
+      ],
+      "seats" : 
+      {
+        "capacity" : 50,
+        "remaining" : 50,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "It And Society"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "INQR-1240" : 
   {
@@ -1261284,7 +1261311,30 @@
         "Physics Readings"
       ]
     },
-    "latest_term" : "202609"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 9,
+        "min" : 1
+      },
+      "instructors" : 
+      [
+        "Humberto Terrones Maldonado"
+      ],
+      "seats" : 
+      {
+        "capacity" : 10,
+        "remaining" : 9,
+        "taken" : 1
+      },
+      "title" : 
+      [
+        "Gw-bse Calc For H-bn Sys"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "PHYS-6960" : 
   {
@@ -1294209,7 +1294259,7 @@
       },
       "instructors" : 
       [
-        "Yingrui Yang"
+        "Mahir Emrah Aktunc"
       ],
       "seats" : 
       {
