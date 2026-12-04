@@ -20332,7 +20332,7 @@
     "corequisites" : null,
     "cross_listings" : 
     [
-      "CSCI-4960"
+      "MANE-6967"
     ],
     "prerequisites" : null
   },
@@ -35136,10 +35136,7 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : 
-    [
-      "MANE-1010"
-    ],
+    "cross_listings" : null,
     "prerequisites" : null
   },
   "MANE-1060" : 
@@ -38223,7 +38220,10 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : null,
+    "cross_listings" : 
+    [
+      "CSCI-6960"
+    ],
     "prerequisites" : null
   },
   "MANE-6968" : 
@@ -38232,6 +38232,7 @@
     "corequisites" : null,
     "cross_listings" : 
     [
+      "MANE-4260",
       "MGMT-6968"
     ],
     "prerequisites" : null
@@ -42420,6 +42421,7 @@
     "corequisites" : null,
     "cross_listings" : 
     [
+      "MANE-4260",
       "MANE-6968"
     ],
     "prerequisites" : null
@@ -47054,7 +47056,11 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : null,
+    "cross_listings" : 
+    [
+      "COGS-4960",
+      "COGS-6420"
+    ],
     "prerequisites" : 
     {
       "course" : "PSYC 1200",
