@@ -48474,10 +48474,7 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : 
-    [
-      "STSO-2520"
-    ],
+    "cross_listings" : null,
     "prerequisites" : null
   },
   "STSO-2610" : 
