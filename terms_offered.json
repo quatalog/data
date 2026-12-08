@@ -1747,8 +1747,8 @@
       "seats" : 
       {
         "capacity" : 4000,
-        "remaining" : 3537,
-        "taken" : 463
+        "remaining" : 3538,
+        "taken" : 462
       },
       "title" : 
       [
@@ -194010,8 +194010,8 @@
       "seats" : 
       {
         "capacity" : 256,
-        "remaining" : 79,
-        "taken" : 177
+        "remaining" : 80,
+        "taken" : 176
       },
       "title" : 
       [
@@ -494307,8 +494307,8 @@
       "seats" : 
       {
         "capacity" : 96,
-        "remaining" : 28,
-        "taken" : 68
+        "remaining" : 29,
+        "taken" : 67
       },
       "title" : 
       [
@@ -499177,8 +499177,8 @@
       "seats" : 
       {
         "capacity" : 160,
-        "remaining" : 85,
-        "taken" : 75
+        "remaining" : 86,
+        "taken" : 74
       },
       "title" : 
       [
@@ -500284,8 +500284,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 15,
-        "taken" : 35
+        "remaining" : 16,
+        "taken" : 34
       },
       "title" : 
       [
@@ -595235,8 +595235,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 0,
-        "taken" : 25
+        "remaining" : 1,
+        "taken" : 24
       },
       "title" : 
       [
@@ -597219,8 +597219,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : -1,
-        "taken" : 26
+        "remaining" : 0,
+        "taken" : 25
       },
       "title" : 
       [
@@ -661482,26 +661482,7 @@
         "Adv Power Sys Modeling & Ctrl"
       ]
     },
-    "202701" : 
-    {
-      "attributes" : [],
-      "credits" : 
-      {
-        "max" : 3,
-        "min" : 3
-      },
-      "seats" : 
-      {
-        "capacity" : 10,
-        "remaining" : 6,
-        "taken" : 4
-      },
-      "title" : 
-      [
-        "Pwr Gen Operation & Control"
-      ]
-    },
-    "latest_term" : "202701"
+    "latest_term" : "202609"
   },
   "ECSE-4967" : 
   {
@@ -664350,26 +664331,7 @@
         "Power Generation Operation And Control"
       ]
     },
-    "202701" : 
-    {
-      "attributes" : [],
-      "credits" : 
-      {
-        "max" : 3,
-        "min" : 3
-      },
-      "seats" : 
-      {
-        "capacity" : 20,
-        "remaining" : 19,
-        "taken" : 1
-      },
-      "title" : 
-      [
-        "Power Generation Operation And Control"
-      ]
-    },
-    "latest_term" : "202701"
+    "latest_term" : "202509"
   },
   "ECSE-6141" : 
   {
@@ -722019,8 +721981,8 @@
       "seats" : 
       {
         "capacity" : 328,
-        "remaining" : 28,
-        "taken" : 300
+        "remaining" : 29,
+        "taken" : 299
       },
       "title" : 
       [
@@ -830652,8 +830614,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 85,
-        "remaining" : 60,
+        "capacity" : 90,
+        "remaining" : 65,
         "taken" : 25
       },
       "title" : 
@@ -864745,8 +864707,8 @@
       "seats" : 
       {
         "capacity" : 35,
-        "remaining" : 10,
-        "taken" : 25
+        "remaining" : 11,
+        "taken" : 24
       },
       "title" : 
       [
@@ -1072756,8 +1072718,8 @@
       "seats" : 
       {
         "capacity" : 135,
-        "remaining" : 58,
-        "taken" : 77
+        "remaining" : 59,
+        "taken" : 76
       },
       "title" : 
       [
@@ -1109345,8 +1109307,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 9,
-        "taken" : 41
+        "remaining" : 8,
+        "taken" : 42
       },
       "title" : 
       [

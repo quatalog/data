@@ -25005,9 +25005,14 @@
     "corequisites" : null,
     "cross_listings" : 
     [
-      "ECSE-6140"
+      "ECSE-6180"
     ],
-    "prerequisites" : null
+    "prerequisites" : 
+    {
+      "course" : "ECSE 2110",
+      "min_grade" : "D",
+      "type" : "course"
+    }
   },
   "ECSE-4967" : 
   {
@@ -25138,28 +25143,15 @@
   "ECSE-6140" : 
   {
     "attributes" : [],
-    "corequisites" : null,
+    "corequisites" : 
+    [
+      "ECSE-6110"
+    ],
     "cross_listings" : 
     [
       "ECSE-4966"
     ],
-    "prerequisites" : 
-    {
-      "nested" : 
-      [
-        {
-          "course" : "ECSE 6110",
-          "min_grade" : "D",
-          "type" : "course"
-        },
-        {
-          "course" : "ECSE 4110",
-          "min_grade" : "D",
-          "type" : "course"
-        }
-      ],
-      "type" : "or"
-    }
+    "prerequisites" : null
   },
   "ECSE-6141" : 
   {
