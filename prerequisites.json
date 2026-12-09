@@ -6292,6 +6292,17 @@
     ],
     "prerequisites" : null
   },
+  "BCBP-6550" : 
+  {
+    "attributes" : [],
+    "corequisites" : null,
+    "cross_listings" : 
+    [
+      "BIOL-6550",
+      "BMED-6700"
+    ],
+    "prerequisites" : null
+  },
   "BCBP-6640" : 
   {
     "attributes" : [],
@@ -8470,7 +8481,11 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : null,
+    "cross_listings" : 
+    [
+      "BCBP-6550",
+      "BMED-6700"
+    ],
     "prerequisites" : null
   },
   "BIOL-6640" : 
@@ -9957,7 +9972,11 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : null,
+    "cross_listings" : 
+    [
+      "BCBP-6550",
+      "BIOL-6550"
+    ],
     "prerequisites" : null
   },
   "BMED-6710" : 
@@ -15030,7 +15049,38 @@
     "attributes" : [],
     "corequisites" : null,
     "cross_listings" : null,
-    "prerequisites" : null
+    "prerequisites" : 
+    {
+      "nested" : 
+      [
+        {
+          "course" : "CSCI 1100",
+          "min_grade" : "D",
+          "type" : "course"
+        },
+        {
+          "course" : "PSYC 2120",
+          "min_grade" : "D",
+          "type" : "course"
+        },
+        {
+          "course" : "PHIL 2120",
+          "min_grade" : "D",
+          "type" : "course"
+        },
+        {
+          "course" : "COGS 2120",
+          "min_grade" : "D",
+          "type" : "course"
+        },
+        {
+          "course" : "PSYC 1200",
+          "min_grade" : "D",
+          "type" : "course"
+        }
+      ],
+      "type" : "or"
+    }
   },
   "COGS-4962" : 
   {

@@ -182916,6 +182916,33 @@
     },
     "latest_term" : "201209"
   },
+  "BCBP-6550" : 
+  {
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 3,
+        "min" : 3
+      },
+      "instructors" : 
+      [
+        "Juergen Hahn"
+      ],
+      "seats" : 
+      {
+        "capacity" : 25,
+        "remaining" : 25,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "Ethical Issues In Biotechnology"
+      ]
+    },
+    "latest_term" : "202701"
+  },
   "BCBP-6640" : 
   {
     "200701" : 
@@ -289351,8 +289378,8 @@
       "seats" : 
       {
         "capacity" : 180,
-        "remaining" : 49,
-        "taken" : 131
+        "remaining" : 48,
+        "taken" : 132
       },
       "title" : 
       [
@@ -380567,8 +380594,8 @@
       "seats" : 
       {
         "capacity" : 75,
-        "remaining" : 1,
-        "taken" : 74
+        "remaining" : 0,
+        "taken" : 75
       },
       "title" : 
       [
@@ -426704,7 +426731,30 @@
         "Pcjt Based Apprch: Ai Alignmnt"
       ]
     },
-    "latest_term" : "202601"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 4,
+        "min" : 4
+      },
+      "instructors" : 
+      [
+        "James A. Hendler"
+      ],
+      "seats" : 
+      {
+        "capacity" : 25,
+        "remaining" : 25,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "Project-oriented Ai Alignment"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "COGS-4962" : 
   {
@@ -708956,8 +709006,8 @@
       "seats" : 
       {
         "capacity" : 95,
-        "remaining" : 23,
-        "taken" : 72
+        "remaining" : 22,
+        "taken" : 73
       },
       "title" : 
       [
@@ -843664,15 +843714,15 @@
       "instructors" : 
       [
         "Karen M. Dvorak",
-        "Emily Marie Nicholson",
+        "Emily Marie Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran",
         "Karen M. Dvorak",
-        "Emily Marie Nicholson",
+        "Emily Marie Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran",
         "Karen M. Dvorak",
-        "Emily Marie Nicholson",
+        "Emily Marie Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran"
       ],
@@ -843706,7 +843756,7 @@
       [
         "Asish Ghosh",
         "Karen M. Dvorak",
-        "Emily Marie Nicholson",
+        "Emily Marie Ross",
         "Nicole Catherine Doran",
         "Dawn M. Cairns-Weaver"
       ],
@@ -845167,8 +845217,8 @@
       "seats" : 
       {
         "capacity" : 660,
-        "remaining" : 398,
-        "taken" : 262
+        "remaining" : 397,
+        "taken" : 263
       },
       "title" : 
       [
@@ -987260,8 +987310,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 30,
-        "remaining" : 11,
+        "capacity" : 25,
+        "remaining" : 6,
         "taken" : 19
       },
       "title" : 
@@ -1002043,8 +1002093,8 @@
       "seats" : 
       {
         "capacity" : 20,
-        "remaining" : 16,
-        "taken" : 4
+        "remaining" : 15,
+        "taken" : 5
       },
       "title" : 
       [
@@ -1013699,8 +1013749,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 42,
-        "taken" : 18
+        "remaining" : 41,
+        "taken" : 19
       },
       "title" : 
       [
@@ -1072717,8 +1072767,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 135,
-        "remaining" : 59,
+        "capacity" : 125,
+        "remaining" : 49,
         "taken" : 76
       },
       "title" : 
@@ -1080096,8 +1080146,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 85,
-        "remaining" : 31,
+        "capacity" : 75,
+        "remaining" : 21,
         "taken" : 54
       },
       "title" : 
@@ -1112353,8 +1112403,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 30,
-        "remaining" : 27,
+        "capacity" : 20,
+        "remaining" : 17,
         "taken" : 3
       },
       "title" : 
@@ -1154872,8 +1154922,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 0,
-        "remaining" : 0,
+        "capacity" : 10,
+        "remaining" : 10,
         "taken" : 0
       },
       "title" : 
@@ -1212756,8 +1212806,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : -1,
+        "capacity" : 26,
+        "remaining" : 0,
         "taken" : 26
       },
       "title" : 
@@ -1294270,8 +1294320,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : -4,
+        "capacity" : 30,
+        "remaining" : 1,
         "taken" : 29
       },
       "title" : 
