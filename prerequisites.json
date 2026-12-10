@@ -1736,7 +1736,7 @@
     "corequisites" : null,
     "cross_listings" : 
     [
-      "MATH-6790"
+      "ARCH-6963"
     ],
     "prerequisites" : null
   },
@@ -2675,7 +2675,10 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : null,
+    "cross_listings" : 
+    [
+      "ARCH-4963"
+    ],
     "prerequisites" : null
   },
   "ARCH-6964" : 
@@ -39728,10 +39731,7 @@
   {
     "attributes" : [],
     "corequisites" : null,
-    "cross_listings" : 
-    [
-      "ARCH-4963"
-    ],
+    "cross_listings" : null,
     "prerequisites" : null
   },
   "MATH-6791" : 

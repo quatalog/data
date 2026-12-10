@@ -27454,8 +27454,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 38,
-        "remaining" : 11,
+        "capacity" : 35,
+        "remaining" : 8,
         "taken" : 27
       },
       "title" : 
@@ -37113,8 +37113,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 38,
-        "remaining" : 14,
+        "capacity" : 30,
+        "remaining" : 6,
         "taken" : 24
       },
       "title" : 
@@ -193078,8 +193078,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 240,
-        "remaining" : 62,
+        "capacity" : 230,
+        "remaining" : 52,
         "taken" : 178
       },
       "title" : 
@@ -196523,8 +196523,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 160,
-        "remaining" : 61,
+        "capacity" : 140,
+        "remaining" : 41,
         "taken" : 99
       },
       "title" : 
@@ -627058,8 +627058,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 0,
-        "taken" : 60
+        "remaining" : -1,
+        "taken" : 61
       },
       "title" : 
       [
@@ -644548,8 +644548,8 @@
       "seats" : 
       {
         "capacity" : 31,
-        "remaining" : -2,
-        "taken" : 33
+        "remaining" : -3,
+        "taken" : 34
       },
       "title" : 
       [
@@ -669262,8 +669262,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 34,
-        "taken" : 16
+        "remaining" : 33,
+        "taken" : 17
       },
       "title" : 
       [
@@ -670873,8 +670873,8 @@
       "seats" : 
       {
         "capacity" : 65,
-        "remaining" : 52,
-        "taken" : 13
+        "remaining" : 51,
+        "taken" : 14
       },
       "title" : 
       [
@@ -690517,12 +690517,13 @@
         "Tong Zhang",
         "Zheyu Zhang",
         "Luigi Vanfretti",
+        "Alex Patterson",
+        "Anak Agung Julius",
+        "Sandipan Mishra",
         "Stefan Tomov Radev",
         "Ge Wang",
         "Birsen Yazici",
         "Zhaoran Huang",
-        "Anak Agung Julius",
-        "Alex Patterson",
         "Santiago Paternain",
         "Esen Yel",
         "Richard J Radke",
@@ -690535,8 +690536,8 @@
       "seats" : 
       {
         "capacity" : 330,
-        "remaining" : 323,
-        "taken" : 7
+        "remaining" : 322,
+        "taken" : 8
       },
       "title" : 
       [
@@ -813758,7 +813759,7 @@
       "instructors" : 
       [
         "Morgan Frederick Schaller",
-        "Karyn Lynne Rogers",
+        "Jacob Thomas Shelley",
         "Sasha Joy Wagner",
         "Frank Spear",
         "Matthew Weller",
@@ -843714,15 +843715,15 @@
       "instructors" : 
       [
         "Karen M. Dvorak",
-        "Emily Marie Ross",
+        "Emily Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran",
         "Karen M. Dvorak",
-        "Emily Marie Ross",
+        "Emily Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran",
         "Karen M. Dvorak",
-        "Emily Marie Ross",
+        "Emily Ross",
         "Dawn M. Cairns-Weaver",
         "Nicole Catherine Doran"
       ],
@@ -843756,7 +843757,7 @@
       [
         "Asish Ghosh",
         "Karen M. Dvorak",
-        "Emily Marie Ross",
+        "Emily Ross",
         "Nicole Catherine Doran",
         "Dawn M. Cairns-Weaver"
       ],
@@ -963708,8 +963709,8 @@
       "seats" : 
       {
         "capacity" : 5,
-        "remaining" : 2,
-        "taken" : 3
+        "remaining" : 3,
+        "taken" : 2
       },
       "title" : 
       [
@@ -971511,8 +971512,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 75,
-        "remaining" : 14,
+        "capacity" : 70,
+        "remaining" : 9,
         "taken" : 61
       },
       "title" : 
@@ -980624,8 +980625,8 @@
       "seats" : 
       {
         "capacity" : 65,
-        "remaining" : 51,
-        "taken" : 14
+        "remaining" : 52,
+        "taken" : 13
       },
       "title" : 
       [
@@ -987710,8 +987711,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 32,
-        "taken" : 18
+        "remaining" : 33,
+        "taken" : 17
       },
       "title" : 
       [
@@ -1004516,8 +1004517,8 @@
       "seats" : 
       {
         "capacity" : 470,
-        "remaining" : 416,
-        "taken" : 54
+        "remaining" : 417,
+        "taken" : 53
       },
       "title" : 
       [
@@ -1219037,8 +1219038,8 @@
       "seats" : 
       {
         "capacity" : 15,
-        "remaining" : 4,
-        "taken" : 11
+        "remaining" : 3,
+        "taken" : 12
       },
       "title" : 
       [
