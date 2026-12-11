@@ -116638,16 +116638,16 @@
       [
         "Evan Tyler Runyon",
         "Akina Yura",
+        "Norman Curtis Thibodeau",
         "Eric J Latini",
         "Christopher James Fisher-Lochhead",
         "Jacqualine Lee Burk",
-        "Norman Curtis Thibodeau",
-        "Karlinda D. Caldicott",
-        "Katherine Skovira",
-        "Chrysi Nanou",
         "Jamecyn Fredrick Morey",
         "Mark H. Foster",
         "Michael Blostein",
+        "Karlinda D Caldicott",
+        "Katherine Skovira",
+        "Chrysi Nanou",
         "Thomas J. Gerbino",
         "Jingwen Tu",
         "Paul James Quigley"
@@ -116691,15 +116691,15 @@
       [
         "Evan Tyler Runyon",
         "Akina Yura",
+        "Norman Curtis Thibodeau",
         "Eric J Latini",
         "Christopher James Fisher-Lochhead",
         "Jacqualine Lee Burk",
         "Thomas J. Gerbino",
         "Jingwen Tu",
+        "Karlinda D Caldicott",
         "Katherine Skovira",
         "Chrysi Nanou",
-        "Norman Curtis Thibodeau",
-        "Karlinda D. Caldicott",
         "Paul James Quigley",
         "Michael Blostein",
         "Jamecyn Fredrick Morey",
@@ -1212151,8 +1212151,8 @@
       "seats" : 
       {
         "capacity" : 150,
-        "remaining" : 48,
-        "taken" : 102
+        "remaining" : 47,
+        "taken" : 103
       },
       "title" : 
       [
