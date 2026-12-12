@@ -36362,7 +36362,8 @@
     "corequisites" : null,
     "cross_listings" : 
     [
-      "MANE-4965"
+      "MANE-4965",
+      "MANE-6972"
     ],
     "prerequisites" : 
     {
@@ -37445,7 +37446,8 @@
     "corequisites" : null,
     "cross_listings" : 
     [
-      "MANE-4330"
+      "MANE-4330",
+      "MANE-6972"
     ],
     "prerequisites" : null
   },
@@ -38307,6 +38309,17 @@
     [
       "CIVL-4240",
       "MANE-4240"
+    ],
+    "prerequisites" : null
+  },
+  "MANE-6972" : 
+  {
+    "attributes" : [],
+    "corequisites" : null,
+    "cross_listings" : 
+    [
+      "MANE-4330",
+      "MANE-4965"
     ],
     "prerequisites" : null
   },

@@ -2543,8 +2543,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 120,
-        "remaining" : 120,
+        "capacity" : 50,
+        "remaining" : 50,
         "taken" : 0
       },
       "title" : 
@@ -5748,8 +5748,8 @@
       "seats" : 
       {
         "capacity" : 0,
-        "remaining" : 0,
-        "taken" : 0
+        "remaining" : -1,
+        "taken" : 1
       },
       "title" : 
       [
@@ -165831,8 +165831,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : 21,
+        "capacity" : 15,
+        "remaining" : 11,
         "taken" : 4
       },
       "title" : 
@@ -168289,8 +168289,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : 24,
+        "capacity" : 15,
+        "remaining" : 14,
         "taken" : 1
       },
       "title" : 
@@ -274451,30 +274451,7 @@
         "Protect & Commclze Innovation"
       ]
     },
-    "202701" : 
-    {
-      "attributes" : [],
-      "credits" : 
-      {
-        "max" : 2,
-        "min" : 2
-      },
-      "instructors" : 
-      [
-        "Eric Howard Ledet"
-      ],
-      "seats" : 
-      {
-        "capacity" : 15,
-        "remaining" : 15,
-        "taken" : 0
-      },
-      "title" : 
-      [
-        "Protect & Commclze Innovation"
-      ]
-    },
-    "latest_term" : "202701"
+    "latest_term" : "202601"
   },
   "BMED-6962" : 
   {
@@ -286027,8 +286004,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : 23,
-        "taken" : 7
+        "remaining" : 24,
+        "taken" : 6
       },
       "title" : 
       [
@@ -344013,8 +343990,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 60,
-        "remaining" : 9,
+        "capacity" : 55,
+        "remaining" : 4,
         "taken" : 51
       },
       "title" : 
@@ -545510,17 +545487,19 @@
       },
       "instructors" : 
       [
+        "Tomasz Strzalkowski",
         "Chen Wang"
       ],
       "seats" : 
       {
-        "capacity" : 10,
-        "remaining" : 9,
-        "taken" : 1
+        "capacity" : 20,
+        "remaining" : 18,
+        "taken" : 2
       },
       "title" : 
       [
-        "Learned Mis: Theory & Practice"
+        "Learned Mis: Theory & Practice",
+        "Lit Review Refletive Error Sim"
       ]
     },
     "latest_term" : "202701"
@@ -681513,7 +681492,30 @@
         "Decision-making Applications"
       ]
     },
-    "latest_term" : "202609"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 9,
+        "min" : 1
+      },
+      "instructors" : 
+      [
+        "Koushik Kar"
+      ],
+      "seats" : 
+      {
+        "capacity" : 10,
+        "remaining" : 9,
+        "taken" : 1
+      },
+      "title" : 
+      [
+        "Casual Infrnce High Perf Comp"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "ECSE-6960" : 
   {
@@ -733662,8 +733664,8 @@
       "seats" : 
       {
         "capacity" : 340,
-        "remaining" : 47,
-        "taken" : 293
+        "remaining" : 46,
+        "taken" : 294
       },
       "title" : 
       [
@@ -824918,9 +824920,9 @@
       ],
       "seats" : 
       {
-        "capacity" : 20,
-        "remaining" : 15,
-        "taken" : 5
+        "capacity" : 30,
+        "remaining" : 24,
+        "taken" : 6
       },
       "title" : 
       [
@@ -890251,12 +890253,13 @@
       },
       "instructors" : 
       [
+        "Kathleen Sturey Fontaine",
         "Sean Atkinson"
       ],
       "seats" : 
       {
-        "capacity" : 50,
-        "remaining" : 48,
+        "capacity" : 100,
+        "remaining" : 98,
         "taken" : 2
       },
       "title" : 
@@ -897740,12 +897743,13 @@
       },
       "instructors" : 
       [
+        "Selmer Bringsjord",
         "Mohammed J. Zaki"
       ],
       "seats" : 
       {
-        "capacity" : 10,
-        "remaining" : 9,
+        "capacity" : 20,
+        "remaining" : 19,
         "taken" : 1
       },
       "title" : 
@@ -929845,8 +929849,8 @@
       "seats" : 
       {
         "capacity" : 220,
-        "remaining" : -10,
-        "taken" : 230
+        "remaining" : -11,
+        "taken" : 231
       },
       "title" : 
       [
@@ -931265,8 +931269,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 255,
-        "remaining" : 82,
+        "capacity" : 225,
+        "remaining" : 52,
         "taken" : 173
       },
       "title" : 
@@ -952371,8 +952375,8 @@
       "seats" : 
       {
         "capacity" : 52,
-        "remaining" : -5,
-        "taken" : 57
+        "remaining" : -6,
+        "taken" : 58
       },
       "title" : 
       [
@@ -967286,8 +967290,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 180,
-        "remaining" : 28,
+        "capacity" : 170,
+        "remaining" : 18,
         "taken" : 152
       },
       "title" : 
@@ -973420,8 +973424,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 90,
-        "remaining" : 25,
+        "capacity" : 80,
+        "remaining" : 15,
         "taken" : 65
       },
       "title" : 
@@ -1002132,6 +1002136,33 @@
     },
     "latest_term" : "202701"
   },
+  "MANE-6972" : 
+  {
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 3,
+        "min" : 3
+      },
+      "instructors" : 
+      [
+        "Asish Ghosh"
+      ],
+      "seats" : 
+      {
+        "capacity" : 28,
+        "remaining" : 28,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "Lss3 Lean Manuf Operation Dsgn"
+      ]
+    },
+    "latest_term" : "202701"
+  },
   "MANE-6980" : 
   {
     "200301" : 
@@ -1023131,8 +1023162,8 @@
       "seats" : 
       {
         "capacity" : 492,
-        "remaining" : 17,
-        "taken" : 475
+        "remaining" : 16,
+        "taken" : 476
       },
       "title" : 
       [
@@ -1111733,14 +1111764,15 @@
       "instructors" : 
       [
         "Ahmed Mohamed Morad Mohamed Maher Eleish",
+        "Kedong Chen",
         "M.V. Shyam Kumar",
         "Jonathan Alexis McKinney",
         "Kevin Albro Fletcher"
       ],
       "seats" : 
       {
-        "capacity" : 154,
-        "remaining" : 151,
+        "capacity" : 204,
+        "remaining" : 201,
         "taken" : 3
       },
       "title" : 
@@ -1146471,30 +1146503,7 @@
         "Protect & Commclze Innovation"
       ]
     },
-    "202701" : 
-    {
-      "attributes" : [],
-      "credits" : 
-      {
-        "max" : 2,
-        "min" : 2
-      },
-      "instructors" : 
-      [
-        "Eric Howard Ledet"
-      ],
-      "seats" : 
-      {
-        "capacity" : 10,
-        "remaining" : 6,
-        "taken" : 4
-      },
-      "title" : 
-      [
-        "Protect & Commclze Innovation"
-      ]
-    },
-    "latest_term" : "202701"
+    "latest_term" : "202601"
   },
   "MGMT-6790" : 
   {
@@ -1253604,8 +1253613,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : 23,
+        "capacity" : 15,
+        "remaining" : 13,
         "taken" : 2
       },
       "title" : 
@@ -1262060,8 +1262069,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 25,
-        "remaining" : 25,
+        "capacity" : 15,
+        "remaining" : 15,
         "taken" : 0
       },
       "title" : 
@@ -1327975,8 +1327984,8 @@
       "seats" : 
       {
         "capacity" : 385,
-        "remaining" : 13,
-        "taken" : 372
+        "remaining" : 12,
+        "taken" : 373
       },
       "title" : 
       [
@@ -1373097,8 +1373106,8 @@
       "seats" : 
       {
         "capacity" : 35,
-        "remaining" : 14,
-        "taken" : 21
+        "remaining" : 13,
+        "taken" : 22
       },
       "title" : 
       [
