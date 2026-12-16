@@ -1774,8 +1774,8 @@
       "seats" : 
       {
         "capacity" : 3000,
-        "remaining" : 2309,
-        "taken" : 691
+        "remaining" : 2310,
+        "taken" : 690
       },
       "title" : 
       [
@@ -5748,8 +5748,8 @@
       "seats" : 
       {
         "capacity" : 0,
-        "remaining" : -1,
-        "taken" : 1
+        "remaining" : -2,
+        "taken" : 2
       },
       "title" : 
       [
@@ -7424,14 +7424,13 @@
       },
       "instructors" : 
       [
-        "Thomas M. Abbott",
         "Jessica Skinzera",
         "Constance M Grega"
       ],
       "seats" : 
       {
-        "capacity" : 570,
-        "remaining" : 554,
+        "capacity" : 540,
+        "remaining" : 524,
         "taken" : 16
       },
       "title" : 
@@ -103109,8 +103108,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 9,
-        "taken" : 16
+        "remaining" : 10,
+        "taken" : 15
       },
       "title" : 
       [
@@ -124609,8 +124608,8 @@
       "seats" : 
       {
         "capacity" : 19,
-        "remaining" : 2,
-        "taken" : 17
+        "remaining" : 3,
+        "taken" : 16
       },
       "title" : 
       [
@@ -157880,8 +157879,8 @@
       "seats" : 
       {
         "capacity" : 400,
-        "remaining" : 37,
-        "taken" : 363
+        "remaining" : 38,
+        "taken" : 362
       },
       "title" : 
       [
@@ -622610,8 +622609,8 @@
       "seats" : 
       {
         "capacity" : 120,
-        "remaining" : 0,
-        "taken" : 120
+        "remaining" : -1,
+        "taken" : 121
       },
       "title" : 
       [
@@ -729155,8 +729154,8 @@
       "seats" : 
       {
         "capacity" : 120,
-        "remaining" : 31,
-        "taken" : 89
+        "remaining" : 30,
+        "taken" : 90
       },
       "title" : 
       [
@@ -872225,7 +872224,30 @@
         "Integer & Combinatorial Opt."
       ]
     },
-    "latest_term" : "202501"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 4,
+        "min" : 4
+      },
+      "instructors" : 
+      [
+        "John E. Mitchell"
+      ],
+      "seats" : 
+      {
+        "capacity" : 20,
+        "remaining" : 20,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "Integer & Combinatorial Opt."
+      ]
+    },
+    "latest_term" : "202701"
   },
   "ISYE-6770" : 
   {
@@ -1017133,8 +1017155,8 @@
       "seats" : 
       {
         "capacity" : 126,
-        "remaining" : 0,
-        "taken" : 126
+        "remaining" : 1,
+        "taken" : 125
       },
       "title" : 
       [
@@ -1068204,7 +1068226,30 @@
         "Integer & Combinatorial Opt."
       ]
     },
-    "latest_term" : "202501"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 4,
+        "min" : 4
+      },
+      "instructors" : 
+      [
+        "John E. Mitchell"
+      ],
+      "seats" : 
+      {
+        "capacity" : 20,
+        "remaining" : 20,
+        "taken" : 0
+      },
+      "title" : 
+      [
+        "Integer & Combinatorial Opt."
+      ]
+    },
+    "latest_term" : "202701"
   },
   "MATP-6640" : 
   {
@@ -1293504,8 +1293549,8 @@
       },
       "instructors" : 
       [
-        "James A. Hendler",
-        "Yingrui Yang"
+        "Yingrui Yang",
+        "James A. Hendler"
       ],
       "seats" : 
       {
@@ -1301643,8 +1301688,8 @@
       },
       "instructors" : 
       [
-        "James A. Hendler",
-        "Yingrui Yang"
+        "Yingrui Yang",
+        "James A. Hendler"
       ],
       "seats" : 
       {
@@ -1327071,8 +1327116,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 100,
-        "remaining" : 70,
+        "capacity" : 60,
+        "remaining" : 30,
         "taken" : 30
       },
       "title" : 
