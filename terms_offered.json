@@ -1774,8 +1774,8 @@
       "seats" : 
       {
         "capacity" : 3000,
-        "remaining" : 2290,
-        "taken" : 710
+        "remaining" : 2285,
+        "taken" : 715
       },
       "title" : 
       [
@@ -7439,8 +7439,8 @@
       "seats" : 
       {
         "capacity" : 540,
-        "remaining" : 490,
-        "taken" : 50
+        "remaining" : 487,
+        "taken" : 53
       },
       "title" : 
       [
@@ -16112,8 +16112,8 @@
       "seats" : 
       {
         "capacity" : 111,
-        "remaining" : 47,
-        "taken" : 64
+        "remaining" : 46,
+        "taken" : 65
       },
       "title" : 
       [
@@ -18790,8 +18790,8 @@
       "seats" : 
       {
         "capacity" : 122,
-        "remaining" : 57,
-        "taken" : 65
+        "remaining" : 56,
+        "taken" : 66
       },
       "title" : 
       [
@@ -21418,8 +21418,8 @@
       "seats" : 
       {
         "capacity" : 106,
-        "remaining" : 43,
-        "taken" : 63
+        "remaining" : 42,
+        "taken" : 64
       },
       "title" : 
       [
@@ -32302,8 +32302,8 @@
       "seats" : 
       {
         "capacity" : 6,
-        "remaining" : 0,
-        "taken" : 6
+        "remaining" : 1,
+        "taken" : 5
       },
       "title" : 
       [
@@ -81649,8 +81649,8 @@
       "seats" : 
       {
         "capacity" : 5,
-        "remaining" : 5,
-        "taken" : 0
+        "remaining" : 4,
+        "taken" : 1
       },
       "title" : 
       [
@@ -96197,8 +96197,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 7,
-        "taken" : 18
+        "remaining" : 6,
+        "taken" : 19
       },
       "title" : 
       [
@@ -103145,8 +103145,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 9,
-        "taken" : 16
+        "remaining" : 8,
+        "taken" : 17
       },
       "title" : 
       [
@@ -106148,8 +106148,8 @@
       "seats" : 
       {
         "capacity" : 38,
-        "remaining" : 0,
-        "taken" : 38
+        "remaining" : -1,
+        "taken" : 39
       },
       "title" : 
       [
@@ -120959,8 +120959,8 @@
       "seats" : 
       {
         "capacity" : 40,
-        "remaining" : 21,
-        "taken" : 19
+        "remaining" : 20,
+        "taken" : 20
       },
       "title" : 
       [
@@ -157916,8 +157916,8 @@
       "seats" : 
       {
         "capacity" : 400,
-        "remaining" : 31,
-        "taken" : 369
+        "remaining" : 32,
+        "taken" : 368
       },
       "title" : 
       [
@@ -209339,8 +209339,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : 17,
-        "taken" : 13
+        "remaining" : 18,
+        "taken" : 12
       },
       "title" : 
       [
@@ -219262,8 +219262,8 @@
       "seats" : 
       {
         "capacity" : 40,
-        "remaining" : 6,
-        "taken" : 34
+        "remaining" : 5,
+        "taken" : 35
       },
       "title" : 
       [
@@ -233616,8 +233616,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 27,
-        "taken" : 33
+        "remaining" : 26,
+        "taken" : 34
       },
       "title" : 
       [
@@ -246573,8 +246573,8 @@
       "seats" : 
       {
         "capacity" : 130,
-        "remaining" : 119,
-        "taken" : 11
+        "remaining" : 118,
+        "taken" : 12
       },
       "title" : 
       [
@@ -254340,8 +254340,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 5,
-        "taken" : 20
+        "remaining" : 4,
+        "taken" : 21
       },
       "title" : 
       [
@@ -263923,8 +263923,8 @@
       "seats" : 
       {
         "capacity" : 565,
-        "remaining" : 560,
-        "taken" : 5
+        "remaining" : 559,
+        "taken" : 6
       },
       "title" : 
       [
@@ -289391,8 +289391,8 @@
       "seats" : 
       {
         "capacity" : 180,
-        "remaining" : 43,
-        "taken" : 137
+        "remaining" : 42,
+        "taken" : 138
       },
       "title" : 
       [
@@ -292433,8 +292433,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 0,
-        "taken" : 25
+        "remaining" : 1,
+        "taken" : 24
       },
       "title" : 
       [
@@ -319380,8 +319380,8 @@
       "seats" : 
       {
         "capacity" : 80,
-        "remaining" : 49,
-        "taken" : 31
+        "remaining" : 48,
+        "taken" : 32
       },
       "title" : 
       [
@@ -347401,8 +347401,8 @@
       "seats" : 
       {
         "capacity" : 600,
-        "remaining" : 599,
-        "taken" : 1
+        "remaining" : 598,
+        "taken" : 2
       },
       "title" : 
       [
@@ -400590,8 +400590,8 @@
       "seats" : 
       {
         "capacity" : 10,
-        "remaining" : 4,
-        "taken" : 6
+        "remaining" : 3,
+        "taken" : 7
       },
       "title" : 
       [
@@ -426760,8 +426760,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 24,
-        "taken" : 1
+        "remaining" : 23,
+        "taken" : 2
       },
       "title" : 
       [
@@ -484710,8 +484710,8 @@
       "seats" : 
       {
         "capacity" : 80,
-        "remaining" : 24,
-        "taken" : 56
+        "remaining" : 23,
+        "taken" : 57
       },
       "title" : 
       [
@@ -487840,8 +487840,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 6,
-        "taken" : 19
+        "remaining" : 7,
+        "taken" : 18
       },
       "title" : 
       [
@@ -500452,8 +500452,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : -24,
-        "taken" : 54
+        "remaining" : -23,
+        "taken" : 53
       },
       "title" : 
       [
@@ -507036,8 +507036,8 @@
       "seats" : 
       {
         "capacity" : 120,
-        "remaining" : 13,
-        "taken" : 107
+        "remaining" : 14,
+        "taken" : 106
       },
       "title" : 
       [
@@ -524998,8 +524998,8 @@
       "seats" : 
       {
         "capacity" : 15,
-        "remaining" : 6,
-        "taken" : 9
+        "remaining" : 7,
+        "taken" : 8
       },
       "title" : 
       [
@@ -593930,8 +593930,8 @@
       "seats" : 
       {
         "capacity" : 200,
-        "remaining" : 1,
-        "taken" : 199
+        "remaining" : 0,
+        "taken" : 200
       },
       "title" : 
       [
@@ -601406,8 +601406,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 16,
-        "taken" : 9
+        "remaining" : 17,
+        "taken" : 8
       },
       "title" : 
       [
@@ -630401,8 +630401,8 @@
       "seats" : 
       {
         "capacity" : 110,
-        "remaining" : 23,
-        "taken" : 87
+        "remaining" : 24,
+        "taken" : 86
       },
       "title" : 
       [
@@ -640739,8 +640739,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : 12,
-        "taken" : 18
+        "remaining" : 13,
+        "taken" : 17
       },
       "title" : 
       [
@@ -645655,8 +645655,8 @@
       "seats" : 
       {
         "capacity" : 10,
-        "remaining" : -3,
-        "taken" : 13
+        "remaining" : -4,
+        "taken" : 14
       },
       "title" : 
       [
@@ -684531,8 +684531,8 @@
       "seats" : 
       {
         "capacity" : 15,
-        "remaining" : 6,
-        "taken" : 9
+        "remaining" : 5,
+        "taken" : 10
       },
       "title" : 
       [
@@ -686607,8 +686607,8 @@
       "seats" : 
       {
         "capacity" : 10,
-        "remaining" : 6,
-        "taken" : 4
+        "remaining" : 5,
+        "taken" : 5
       },
       "title" : 
       [
@@ -690619,6 +690619,7 @@
       },
       "instructors" : 
       [
+        "Boon Siew Ooi",
         "Brian James McDermott",
         "Stefan Tomov Radev",
         "Birsen Yazici",
@@ -690645,8 +690646,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 250,
-        "remaining" : 244,
+        "capacity" : 260,
+        "remaining" : 254,
         "taken" : 6
       },
       "title" : 
@@ -698741,6 +698742,7 @@
       },
       "instructors" : 
       [
+        "Boon Siew Ooi",
         "Bulent Yener",
         "Sufei Shi",
         "Robert Frank Karlicek",
@@ -698778,9 +698780,9 @@
       ],
       "seats" : 
       {
-        "capacity" : 373,
-        "remaining" : 307,
-        "taken" : 66
+        "capacity" : 383,
+        "remaining" : 315,
+        "taken" : 68
       },
       "title" : 
       [
@@ -706804,8 +706806,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 17,
-        "taken" : 43
+        "remaining" : 16,
+        "taken" : 44
       },
       "title" : 
       [
@@ -711156,8 +711158,8 @@
       "seats" : 
       {
         "capacity" : 300,
-        "remaining" : 71,
-        "taken" : 229
+        "remaining" : 70,
+        "taken" : 230
       },
       "title" : 
       [
@@ -717367,8 +717369,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 250,
-        "remaining" : 169,
+        "capacity" : 175,
+        "remaining" : 94,
         "taken" : 81
       },
       "title" : 
@@ -790069,8 +790071,8 @@
       "seats" : 
       {
         "capacity" : 24,
-        "remaining" : -2,
-        "taken" : 26
+        "remaining" : -1,
+        "taken" : 25
       },
       "title" : 
       [
@@ -793588,8 +793590,8 @@
       "seats" : 
       {
         "capacity" : 40,
-        "remaining" : 5,
-        "taken" : 35
+        "remaining" : 4,
+        "taken" : 36
       },
       "title" : 
       [
@@ -843829,8 +843831,8 @@
       "seats" : 
       {
         "capacity" : 2400,
-        "remaining" : 2353,
-        "taken" : 47
+        "remaining" : 2350,
+        "taken" : 50
       },
       "title" : 
       [
@@ -844361,8 +844363,8 @@
       "seats" : 
       {
         "capacity" : 120,
-        "remaining" : 44,
-        "taken" : 76
+        "remaining" : 43,
+        "taken" : 77
       },
       "title" : 
       [
@@ -845283,8 +845285,8 @@
       "seats" : 
       {
         "capacity" : 360,
-        "remaining" : 90,
-        "taken" : 270
+        "remaining" : 89,
+        "taken" : 271
       },
       "title" : 
       [
@@ -885626,8 +885628,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 50,
-        "taken" : 0
+        "remaining" : 49,
+        "taken" : 1
       },
       "title" : 
       [
@@ -925474,8 +925476,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : -1,
-        "taken" : 26
+        "remaining" : 0,
+        "taken" : 25
       },
       "title" : 
       [
@@ -930752,8 +930754,8 @@
       "seats" : 
       {
         "capacity" : 75,
-        "remaining" : 14,
-        "taken" : 61
+        "remaining" : 13,
+        "taken" : 62
       },
       "title" : 
       [
@@ -931355,8 +931357,8 @@
       "seats" : 
       {
         "capacity" : 225,
-        "remaining" : 39,
-        "taken" : 186
+        "remaining" : 38,
+        "taken" : 187
       },
       "title" : 
       [
@@ -932149,8 +932151,8 @@
       "seats" : 
       {
         "capacity" : 330,
-        "remaining" : 38,
-        "taken" : 292
+        "remaining" : 37,
+        "taken" : 293
       },
       "title" : 
       [
@@ -934465,8 +934467,8 @@
       "seats" : 
       {
         "capacity" : 340,
-        "remaining" : 38,
-        "taken" : 302
+        "remaining" : 39,
+        "taken" : 301
       },
       "title" : 
       [
@@ -943531,8 +943533,8 @@
       "seats" : 
       {
         "capacity" : 85,
-        "remaining" : 11,
-        "taken" : 74
+        "remaining" : 10,
+        "taken" : 75
       },
       "title" : 
       [
@@ -944594,8 +944596,8 @@
       "seats" : 
       {
         "capacity" : 95,
-        "remaining" : 18,
-        "taken" : 77
+        "remaining" : 17,
+        "taken" : 78
       },
       "title" : 
       [
@@ -948060,8 +948062,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 11,
-        "taken" : 49
+        "remaining" : 12,
+        "taken" : 48
       },
       "title" : 
       [
@@ -952213,8 +952215,8 @@
       "seats" : 
       {
         "capacity" : 160,
-        "remaining" : 33,
-        "taken" : 127
+        "remaining" : 34,
+        "taken" : 126
       },
       "title" : 
       [
@@ -962806,8 +962808,8 @@
       "seats" : 
       {
         "capacity" : 220,
-        "remaining" : 29,
-        "taken" : 191
+        "remaining" : 28,
+        "taken" : 192
       },
       "title" : 
       [
@@ -963168,8 +963170,8 @@
       "seats" : 
       {
         "capacity" : 180,
-        "remaining" : 1,
-        "taken" : 179
+        "remaining" : 0,
+        "taken" : 180
       },
       "title" : 
       [
@@ -967737,8 +967739,8 @@
       "seats" : 
       {
         "capacity" : 115,
-        "remaining" : -1,
-        "taken" : 116
+        "remaining" : -2,
+        "taken" : 117
       },
       "title" : 
       [
@@ -981037,8 +981039,8 @@
       "seats" : 
       {
         "capacity" : 20,
-        "remaining" : 11,
-        "taken" : 9
+        "remaining" : 10,
+        "taken" : 10
       },
       "title" : 
       [
@@ -982864,8 +982866,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 7,
-        "taken" : 18
+        "remaining" : 6,
+        "taken" : 19
       },
       "title" : 
       [
@@ -987401,8 +987403,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 6,
-        "taken" : 19
+        "remaining" : 7,
+        "taken" : 18
       },
       "title" : 
       [
@@ -996659,8 +996661,8 @@
       "seats" : 
       {
         "capacity" : 35,
-        "remaining" : 31,
-        "taken" : 4
+        "remaining" : 30,
+        "taken" : 5
       },
       "title" : 
       [
@@ -997633,8 +997635,8 @@
       "seats" : 
       {
         "capacity" : 35,
-        "remaining" : 20,
-        "taken" : 15
+        "remaining" : 21,
+        "taken" : 14
       },
       "title" : 
       [
@@ -1000577,8 +1000579,8 @@
       "seats" : 
       {
         "capacity" : 15,
-        "remaining" : 7,
-        "taken" : 8
+        "remaining" : 5,
+        "taken" : 10
       },
       "title" : 
       [
@@ -1002238,8 +1002240,8 @@
       "seats" : 
       {
         "capacity" : 28,
-        "remaining" : 26,
-        "taken" : 2
+        "remaining" : 25,
+        "taken" : 3
       },
       "title" : 
       [
@@ -1004708,8 +1004710,8 @@
       "seats" : 
       {
         "capacity" : 530,
-        "remaining" : 491,
-        "taken" : 39
+        "remaining" : 490,
+        "taken" : 40
       },
       "title" : 
       [
@@ -1013866,8 +1013868,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 37,
-        "taken" : 23
+        "remaining" : 36,
+        "taken" : 24
       },
       "title" : 
       [
@@ -1020803,8 +1020805,8 @@
       "seats" : 
       {
         "capacity" : 480,
-        "remaining" : 69,
-        "taken" : 411
+        "remaining" : 70,
+        "taken" : 410
       },
       "title" : 
       [
@@ -1025261,12 +1025263,13 @@
       },
       "instructors" : 
       [
+        "Kseniya Yevgenyevna Klyachko",
         "Margaret Z. Kiehl"
       ],
       "seats" : 
       {
-        "capacity" : 50,
-        "remaining" : 50,
+        "capacity" : 100,
+        "remaining" : 100,
         "taken" : 0
       },
       "title" : 
@@ -1032892,8 +1032895,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 1,
-        "taken" : 49
+        "remaining" : 0,
+        "taken" : 50
       },
       "title" : 
       [
@@ -1039381,8 +1039384,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 10,
-        "taken" : 50
+        "remaining" : 9,
+        "taken" : 51
       },
       "title" : 
       [
@@ -1052992,7 +1052995,31 @@
         "Fermi-hubbard Model"
       ]
     },
-    "latest_term" : "202609"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 9,
+        "min" : 1
+      },
+      "instructors" : 
+      [
+        "Yangyang Xu"
+      ],
+      "seats" : 
+      {
+        "capacity" : 20,
+        "remaining" : 18,
+        "taken" : 2
+      },
+      "title" : 
+      [
+        "Grad Away Opportunity",
+        "Swarm-based Optimization"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "MATH-6950" : 
   {
@@ -1077233,8 +1077260,8 @@
       "seats" : 
       {
         "capacity" : 65,
-        "remaining" : 30,
-        "taken" : 35
+        "remaining" : 29,
+        "taken" : 36
       },
       "title" : 
       [
@@ -1093911,8 +1093938,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 40,
-        "remaining" : 32,
+        "capacity" : 30,
+        "remaining" : 22,
         "taken" : 8
       },
       "title" : 
@@ -1132877,8 +1132904,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 40,
-        "remaining" : 38,
+        "capacity" : 30,
+        "remaining" : 28,
         "taken" : 2
       },
       "title" : 
@@ -1149754,8 +1149781,8 @@
       ],
       "seats" : 
       {
-        "capacity" : 40,
-        "remaining" : 11,
+        "capacity" : 42,
+        "remaining" : 13,
         "taken" : 29
       },
       "title" : 
@@ -1153997,7 +1154024,30 @@
         "Trade & Quote Data Liq Costs"
       ]
     },
-    "latest_term" : "202609"
+    "202701" : 
+    {
+      "attributes" : [],
+      "credits" : 
+      {
+        "max" : 9,
+        "min" : 1
+      },
+      "instructors" : 
+      [
+        "Thiagarajan Ravichandran"
+      ],
+      "seats" : 
+      {
+        "capacity" : 10,
+        "remaining" : 9,
+        "taken" : 1
+      },
+      "title" : 
+      [
+        "Digital Platforms & Ecosystems"
+      ]
+    },
+    "latest_term" : "202701"
   },
   "MGMT-6941" : 
   {
@@ -1169959,8 +1170009,8 @@
       "seats" : 
       {
         "capacity" : 30,
-        "remaining" : 21,
-        "taken" : 9
+        "remaining" : 20,
+        "taken" : 10
       },
       "title" : 
       [
@@ -1195095,8 +1195145,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 35,
-        "taken" : 15
+        "remaining" : 34,
+        "taken" : 16
       },
       "title" : 
       [
@@ -1212268,8 +1212318,8 @@
       "seats" : 
       {
         "capacity" : 130,
-        "remaining" : 30,
-        "taken" : 100
+        "remaining" : 29,
+        "taken" : 101
       },
       "title" : 
       [
@@ -1289120,8 +1289170,8 @@
       "seats" : 
       {
         "capacity" : 70,
-        "remaining" : 12,
-        "taken" : 58
+        "remaining" : 11,
+        "taken" : 59
       },
       "title" : 
       [
@@ -1294366,8 +1294416,8 @@
       "seats" : 
       {
         "capacity" : 13,
-        "remaining" : 2,
-        "taken" : 11
+        "remaining" : 1,
+        "taken" : 12
       },
       "title" : 
       [
@@ -1328093,8 +1328143,8 @@
       "seats" : 
       {
         "capacity" : 385,
-        "remaining" : 10,
-        "taken" : 375
+        "remaining" : 7,
+        "taken" : 378
       },
       "title" : 
       [
@@ -1328962,8 +1329012,8 @@
       "seats" : 
       {
         "capacity" : 28,
-        "remaining" : 2,
-        "taken" : 26
+        "remaining" : 1,
+        "taken" : 27
       },
       "title" : 
       [
@@ -1402520,8 +1402570,8 @@
       "seats" : 
       {
         "capacity" : 25,
-        "remaining" : 1,
-        "taken" : 24
+        "remaining" : 2,
+        "taken" : 23
       },
       "title" : 
       [
