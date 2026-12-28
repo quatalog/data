@@ -597881,8 +597881,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 1,
-        "taken" : 59
+        "remaining" : 0,
+        "taken" : 60
       },
       "title" : 
       [
