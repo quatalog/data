@@ -53805,8 +53805,8 @@
       "seats" : 
       {
         "capacity" : 10,
-        "remaining" : 0,
-        "taken" : 10
+        "remaining" : 1,
+        "taken" : 9
       },
       "title" : 
       [
@@ -487444,8 +487444,8 @@
       "seats" : 
       {
         "capacity" : 200,
-        "remaining" : 21,
-        "taken" : 179
+        "remaining" : 22,
+        "taken" : 178
       },
       "title" : 
       [
@@ -510939,8 +510939,8 @@
       "seats" : 
       {
         "capacity" : 48,
-        "remaining" : 4,
-        "taken" : 44
+        "remaining" : 3,
+        "taken" : 45
       },
       "title" : 
       [
@@ -845449,8 +845449,8 @@
       "seats" : 
       {
         "capacity" : 50,
-        "remaining" : 48,
-        "taken" : 2
+        "remaining" : 49,
+        "taken" : 1
       },
       "title" : 
       [
@@ -850703,14 +850703,13 @@
       "instructors" : 
       [
         "Morgan Frederick Schaller",
-        "Jacob Thomas Shelley",
         "Matthew Adam Pasek",
         "Matthew Weller"
       ],
       "seats" : 
       {
-        "capacity" : 40,
-        "remaining" : 40,
+        "capacity" : 30,
+        "remaining" : 30,
         "taken" : 0
       },
       "title" : 
@@ -1230534,8 +1230533,8 @@
       "seats" : 
       {
         "capacity" : 464,
-        "remaining" : 217,
-        "taken" : 247
+        "remaining" : 216,
+        "taken" : 248
       },
       "title" : 
       [
@@ -1327255,8 +1327254,8 @@
       "seats" : 
       {
         "capacity" : 60,
-        "remaining" : 3,
-        "taken" : 57
+        "remaining" : 2,
+        "taken" : 58
       },
       "title" : 
       [
